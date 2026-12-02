@@ -1,0 +1,47 @@
+name: collect
+
+# MVG only publishes live delays for upcoming departures, so a job polls the
+# boards every ~75s for ~5h40m and commits finalized departures once an hour.
+# Four staggered runs cover ~04:30-02:30 Munich time.
+on:
+  schedule:
+    - cron: "25 3 * * *"
+    - cron: "10 9 * * *"
+    - cron: "55 14 * * *"
+    - cron: "40 20 * * *"
+  workflow_dispatch:
+    inputs:
+      chunks:
+        description: "number of 65-minute polling chunks"
+        default: "5"
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Poll and commit hourly
+        env:
+          CHUNKS: ${{ github.event.inputs.chunks || '5' }}
+        run: |
+          git config user.name "commute-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in $(seq 1 "$CHUNKS"); do
+            python collector/collect.py --minutes 65 --out data || true
+            git add data
+            if ! git diff --cached --quiet; then
+              git commit -q -m "data: $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')"
+              for n in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep $((n*5)); done
+            fi
+          done

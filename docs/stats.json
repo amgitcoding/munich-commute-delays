@@ -1,0 +1,34 @@
+{
+ "generated": "2026-12-02T21:07+01:00",
+ "days": [
+  "2026-12-02"
+ ],
+ "departures": 22,
+ "journeys": 0,
+ "overall": {
+  "am": {
+   "n": 0,
+   "transfer_ok": null,
+   "late_p50": null,
+   "late_p90": null,
+   "on_time": null,
+   "start_delay_mean": null
+  },
+  "pm": {
+   "n": 0,
+   "transfer_ok": null,
+   "late_p50": null,
+   "late_p90": null,
+   "on_time": null,
+   "start_delay_mean": null
+  }
+ },
+ "grid": [],
+ "lines": [],
+ "pasing_delay": {},
+ "leave_at": {
+  "am": {},
+  "pm": {}
+ },
+ "recent": []
+}
