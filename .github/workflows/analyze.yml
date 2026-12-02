@@ -1,0 +1,33 @@
+name: analyze
+
+# Rebuild docs/stats.json (served by GitHub Pages) a few times a day.
+on:
+  schedule:
+    - cron: "17 9,13,18,22 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: analyze
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python analysis/analyze.py
+      - name: Commit stats
+        run: |
+          git config user.name "commute-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/stats.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "stats: $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')"
+          for n in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep $((n*5)); done

@@ -23,6 +23,7 @@ WALK = {"Karlsplatz": 3, "Hauptbahnhof": 8}          # min transfer time (min)
 U4_RUN = {"Karlsplatz": 11, "Hauptbahnhof": 12}       # U4 to Arabellapark (min)
 RB_RUN_TO_HBF = 7                                     # Pasing -> Hbf (min)
 SLOT = 10                                             # minutes per time slot
+WINDOWS = {"am": (4, 12), "pm": (13, 23)}             # local hours analysed per direction
 
 
 def load():
@@ -171,7 +172,8 @@ def leave_at(journeys, direction, start_h, end_h):
 
 def main():
     rows = load()
-    js = morning(rows) + evening(rows)
+    js = [j for j in morning(rows) + evening(rows)
+          if WINDOWS[j["dir"]][0] <= local(j["dep_p"]).hour < WINDOWS[j["dir"]][1]]
     days = sorted({local(r["planned_ts"]).date().isoformat() for r in rows})
     grid = defaultdict(list)
     for j in js:
@@ -191,7 +193,7 @@ def main():
         if r["station"] == "Pasing":
             cancels[r["line"]][0] += r["cancelled"]
             cancels[r["line"]][1] += 1
-    recent = sorted(js, key=lambda j: j["dep_p"])[-60:]
+    recent = [j for d in ("am", "pm") for j in sorted((j for j in js if j["dir"] == d), key=lambda j: j["dep_p"])[-30:]]
     stats = dict(
         generated=datetime.now(TZ).isoformat(timespec="minutes"),
         days=days, departures=len(rows), journeys=len(js),

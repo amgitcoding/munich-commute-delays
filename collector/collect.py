@@ -38,8 +38,14 @@ GRACE_S = 120  # keep a departure this long after it should have left
 def fetch(station_id, types, limit=40):
     url = f"{API}?globalId={station_id}&limit={limit}&transportTypes={types}"
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return json.load(r)
+        except (urllib.error.URLError, TimeoutError, OSError):
+            if attempt == 2:
+                raise
+            time.sleep(2 + 3 * attempt)
 
 
 def key(station_id, d):
