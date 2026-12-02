@@ -1,0 +1,2 @@
+station_id,station,line,line_id,trip_code,destination,transport_type,train_type,platform,platform_changed,planned_ts,realtime_ts,delay_min,realtime,cancelled,sev,first_seen_ts,last_seen_ts,n_obs,first_delay_min,max_delay_min,delay_10min_before,infos
+de:09162:100,Hauptbahnhof,RE1,ddb:90RE1:E:R:j26,425,Ingolstadt Hbf,BAHN,,20,False,1796273880000,1796273880000,,False,True,False,1796249169575,1796250594578,7,,,,Technische Störung am Zug
