@@ -100,7 +100,7 @@ def morning(rows):
         journeys.append(dict(dir="am", line=r["line"], via=via, dep_p=r["planned_ts"], dep_a=r["realtime_ts"],
                              start_delay=r["delay_min"], cancelled=canc,
                              arr_p=plan["planned_ts"] + run, arr_a=act["realtime_ts"] + run,
-                             transfer_ok=(not canc and act is plan), wait=(act["realtime_ts"] - arr_a) / MIN))
+                             transfer_ok=(not canc and act["planned_ts"] <= plan["planned_ts"]), wait=(act["realtime_ts"] - arr_a) / MIN))
     return journeys
 
 
@@ -128,7 +128,7 @@ def evening(rows):
             journeys.append(dict(dir="pm", line=plan["line"], via=via, dep_p=a["planned_ts"], dep_a=a["realtime_ts"],
                                  start_delay=a["delay_min"], cancelled=a["cancelled"],
                                  arr_p=pp["planned_ts"], arr_a=pa["realtime_ts"],
-                                 transfer_ok=(act is plan), wait=(act["realtime_ts"] - m["realtime_ts"] - w) / MIN))
+                                 transfer_ok=(act["planned_ts"] <= plan["planned_ts"]), wait=(act["realtime_ts"] - m["realtime_ts"] - w) / MIN))
     return journeys
 
 
