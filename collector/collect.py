@@ -21,7 +21,7 @@ BOARDS = [
     ("de:09162:10",  "Pasing",       "SBAHN,BAHN", None),
     ("de:09162:1",   "Karlsplatz",   "SBAHN",      None),
     ("de:09162:1",   "Karlsplatz",   "UBAHN",      {"U4", "U5"}),
-    ("de:09162:6",   "Hauptbahnhof", "BAHN",       None),
+    ("de:09162:100", "Hauptbahnhof", "BAHN",       None),  # DB station München Hbf
     ("de:09162:6",   "Hauptbahnhof", "UBAHN",      {"U4", "U5"}),
     ("de:09162:670", "Arabellapark", "UBAHN",      None),
 ]
