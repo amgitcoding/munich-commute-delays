@@ -58,7 +58,7 @@ footer{color:var(--dim);font-size:11px;margin-top:28px;letter-spacing:.04em}
   <header>
     <div>
       <div class="sub">Commute telemetry</div>
-      <h1>Pasing <b>⇄</b> Arabellapark</h1>
+      <h1>Pasing <b>⇄</b> Richard-Strauss-Str.</h1>
     </div>
     <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
       <div class="status"><span class="pulse"></span><span id="meta" class="mono">loading…</span></div>
@@ -69,7 +69,7 @@ footer{color:var(--dim);font-size:11px;margin-top:28px;letter-spacing:.04em}
   <div class="grid kpis" id="kpis"></div>
 
   <div class="card">
-    <h2><span id="leaveTitle">If I'm at Pasing at… I arrive after</span>
+    <h2><span id="leaveTitle">If I leave home at… I'm at work after</span>
       <span class="seg" id="wkSeg"><button data-w="weekday" class="on">MON–FRI</button><button data-w="weekend">WEEKEND</button></span></h2>
     <div class="legend"><span><i style="background:rgba(79,209,255,.25)"></i>typical–bad day (p50–p90)</span><span><i style="background:var(--accent)"></i>median minutes door to door</span></div>
     <div class="scroll"><svg id="leave" width="100%" height="260"></svg></div>
@@ -96,7 +96,7 @@ footer{color:var(--dim);font-size:11px;margin-top:28px;letter-spacing:.04em}
       <div class="scroll" style="max-height:340px;overflow-y:auto"><table id="recent"></table></div>
     </div>
   </div>
-  <footer>Live data from MVG departure boards, polled every ~75 s. Arrival = real departure of the connecting U4 / S-Bahn plus scheduled run time. Transfer windows: 3 min at Karlsplatz, 8 min at Hauptbahnhof.</footer>
+  <footer>Live data from MVG departure boards, polled every ~75 s. Door-to-door times include 5 min home ↔ Pasing and 5 min Richard-Strauss-Str. ↔ work. Arrival = real departure of the connecting U4 / S-Bahn plus scheduled run time. Transfer windows: 3 min at Karlsplatz, 8 min at Hauptbahnhof.</footer>
 </div>
 <div id="tip"></div>
 <script>
@@ -119,7 +119,7 @@ function kpis(){
 }
 
 function leave(){
-  $("#leaveTitle").textContent = dir==="am" ? "If I'm at Pasing at… I reach Arabellapark after" : "If I'm at Arabellapark at… I reach Pasing after";
+  $("#leaveTitle").textContent = dir==="am" ? "If I leave home at… I'm at work after" : "If I leave work at… I'm home after";
   const data=((S.leave_at[dir]||{})[wk])||{};
   const svg=$("#leave"); const keys=Object.keys(data);
   if(!keys.length){svg.innerHTML=`<text x="50%" y="130" text-anchor="middle">collecting data…</text>`;return}

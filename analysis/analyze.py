@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Turn collected departures into commute statistics (docs/stats.json).
 
-Morning:  Pasing --S-Bahn--> Karlsplatz --U4--> Arabellapark
-          Pasing --RB/RE---> Hauptbahnhof --walk--> U4 --> Arabellapark
+Door to door:
+Morning:  home --5'--> Pasing --S-Bahn--> Karlsplatz --U4--> Richard-Strauss-Str. --5'--> work
+          home --5'--> Pasing --RB/RE---> Hauptbahnhof --walk--> U4 --> Richard-Strauss-Str. --5'--> work
 Evening:  the reverse (U4 to Karlsplatz/Hbf, then S-Bahn or RB/RE to Pasing)
 
 Departure boards give each train's (planned, realtime) time at a station. The
@@ -20,7 +21,11 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 MIN = 60_000
 
 WALK = {"Karlsplatz": 3, "Hauptbahnhof": 8}          # min transfer time (min)
-U4_RUN = {"Karlsplatz": 11, "Hauptbahnhof": 12}       # U4 to Arabellapark (min)
+U4_RUN = {"Karlsplatz": 9, "Hauptbahnhof": 10}        # U4 to Richard-Strauss-Str. (min)
+U4_RUN_BACK = {"Karlsplatz": 8, "Hauptbahnhof": 10}   # U4 from Richard-Strauss-Str. (min)
+HOME_WALK = 5                                         # home <-> Pasing platform (min)
+WORK_WALK = 5                                         # Richard-Strauss-Str. <-> work (min)
+U4_STOP = "Richard-Strauss-Straße"
 RB_RUN_TO_HBF = 7                                     # Pasing -> Hbf (min)
 SLOT = 10                                             # minutes per time slot
 WINDOWS = {"am": (4, 12), "pm": (13, 23)}             # local hours analysed per direction
@@ -105,7 +110,11 @@ def morning(rows):
 
 
 def evening(rows):
-    ara = board(rows, "Arabellapark", "UBAHN", "U4")
+    ara = [r for r in board(rows, U4_STOP, "UBAHN", "U4") if r["destination"] != "Arabellapark"]
+    have = {local(r["planned_ts"]).date() for r in ara}
+    for r in board(rows, "Arabellapark", "UBAHN", "U4"):  # before the U4_STOP board existed
+        if local(r["planned_ts"]).date() not in have:
+            ara.append(dict(r, planned_ts=r["planned_ts"] + 2 * MIN, realtime_ts=r["realtime_ts"] + 2 * MIN))
     u4_at = {st: by_trip(board(rows, st, "UBAHN", "U4")) for st in WALK}
     pas = by_trip(board(rows, "Pasing", "SBAHN") + board(rows, "Pasing", "BAHN"))
     onward = {
@@ -115,7 +124,7 @@ def evening(rows):
     journeys = []
     for a in ara:
         for via in WALK:
-            m = match(u4_at[via], a, U4_RUN[via] - 3, U4_RUN[via] + 3)
+            m = match(u4_at[via], a, U4_RUN_BACK[via] - 3, U4_RUN_BACK[via] + 3)
             if not m or not onward[via]:
                 continue
             w = WALK[via] * MIN
@@ -151,8 +160,10 @@ def summarize(js):
 
 
 def leave_at(journeys, direction, start_h, end_h):
-    """If you reach the start station at time t, when do you actually arrive?
-    Per day, take the earliest real arrival among trains actually leaving after t."""
+    """If you leave home (am) / work (pm) at time t, how long until you're at the door?
+    Walk to the station, then per day take the earliest real arrival among trains
+    actually leaving after you get there, plus the walk at the other end."""
+    first, last = (HOME_WALK, WORK_WALK) if direction == "am" else (WORK_WALK, HOME_WALK)
     per_day = defaultdict(list)
     for j in journeys:
         if j["dir"] == direction and not j["cancelled"]:
@@ -163,9 +174,12 @@ def leave_at(journeys, direction, start_h, end_h):
         base = datetime(day.year, day.month, day.day, tzinfo=TZ)
         for m in range(start_h * 60, end_h * 60, 5):
             t = int((base + timedelta(minutes=m)).timestamp() * 1000)
-            cands = [j["arr_a"] for j in js if j["dep_a"] >= t and j["dep_p"] - t < 40 * MIN]
+            at_station = t + first * MIN
+            if not any(at_station <= j["dep_p"] <= at_station + 10 * MIN for j in js):
+                continue  # no data around this time (collector gap)
+            cands = [j["arr_a"] for j in js if j["dep_a"] >= at_station and j["dep_p"] - at_station < 40 * MIN]
             if cands:
-                out[wk][f"{m // 60:02d}:{m % 60:02d}"].append((min(cands) - t) / MIN)
+                out[wk][f"{m // 60:02d}:{m % 60:02d}"].append((min(cands) + last * MIN - t) / MIN)
     return {wk: {slot: dict(n=len(v), p50=pct(v, .5), p90=pct(v, .9), best=round(min(v), 1))
                  for slot, v in sorted(slots.items())} for wk, slots in out.items()}
 

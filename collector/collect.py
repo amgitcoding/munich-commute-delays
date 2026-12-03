@@ -24,6 +24,7 @@ BOARDS = [
     ("de:09162:100", "Hauptbahnhof", "BAHN",       None),  # DB station München Hbf
     ("de:09162:6",   "Hauptbahnhof", "UBAHN",      {"U4", "U5"}),
     ("de:09162:670", "Arabellapark", "UBAHN",      None),
+    ("de:09162:680", "Richard-Strauss-Straße", "UBAHN", {"U4"}),  # Aidan's actual U4 stop
 ]
 
 FIELDS = ["station_id", "station", "line", "line_id", "trip_code", "destination",
