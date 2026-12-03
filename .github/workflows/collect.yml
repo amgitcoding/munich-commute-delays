@@ -2,7 +2,9 @@ name: collect
 
 # MVG only publishes live delays for upcoming departures, so a job polls the
 # boards every ~75s for ~5h40m and commits finalized departures once an hour.
-# Four staggered runs cover ~04:30-02:30 Munich time.
+# Each run re-dispatches the next one when it ends (GITHUB_TOKEN may trigger
+# workflow_dispatch), so collection is continuous; the crons only restart the
+# chain if it ever breaks.
 on:
   schedule:
     - cron: "25 3 * * *"
@@ -21,6 +23,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   collect:
@@ -39,9 +42,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for i in $(seq 1 "$CHUNKS"); do
             python collector/collect.py --minutes 65 --out data || true
-            git add data
+            python analysis/analyze.py || true
+            git add data docs/stats.json
             if ! git diff --cached --quiet; then
               git commit -q -m "data: $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')"
               for n in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep $((n*5)); done
             fi
           done
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --ref main -R "$GITHUB_REPOSITORY"
