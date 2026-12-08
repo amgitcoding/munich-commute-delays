@@ -1,0 +1,2 @@
+station_id,station,line,line_id,trip_code,destination,transport_type,train_type,platform,platform_changed,planned_ts,realtime_ts,delay_min,realtime,cancelled,sev,first_seen_ts,last_seen_ts,n_obs,first_delay_min,max_delay_min,delay_10min_before,infos
+de:09162:1,Karlsplatz,S5,ddb:920S5:A:H:j26,353,Kreuzstraße,SBAHN,,1,False,1796771160000,1796771160000,,False,True,False,1796768807006,1796769557007,11,,,,Reparatur an der Strecke
