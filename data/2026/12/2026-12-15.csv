@@ -1,0 +1,2 @@
+station_id,station,line,line_id,trip_code,destination,transport_type,train_type,platform,platform_changed,planned_ts,realtime_ts,delay_min,realtime,cancelled,sev,first_seen_ts,last_seen_ts,n_obs,first_delay_min,max_delay_min,delay_10min_before,infos
+de:09162:1,Karlsplatz,S8,ddb:920S8: :H:j27,799,Flughafen München,SBAHN,,1,False,1797289680000,1797289680000,,False,True,False,1797281559320,1797282759322,11,,,,Bauarbeiten
