@@ -1,0 +1,9 @@
+station_id,station,line,line_id,trip_code,destination,transport_type,train_type,platform,platform_changed,planned_ts,realtime_ts,delay_min,realtime,cancelled,sev,first_seen_ts,last_seen_ts,n_obs,first_delay_min,max_delay_min,delay_10min_before,infos
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:H:017,429,Neuperlach Süd,UBAHN,,2,False,1797653040000,1797652980000,-1,True,False,False,1797653056133,1797653056133,1,-1,-1,,
+de:09162:1,Karlsplatz,U5,swm:010U5:G:H:017,429,Neuperlach Süd,UBAHN,,2,False,1797653100000,1797653040000,-1,True,False,False,1797653056133,1797653131133,2,-1,-1,,
+de:09162:1,Karlsplatz,S3,ddb:920S3:A:H:j27,5,Ostbahnhof,SBAHN,,1,False,1797652860000,1797653160000,5,True,False,False,1797653056133,1797653206133,3,5,5,,
+de:09162:1,Karlsplatz,S8,ddb:920S8: :R:j27,699,Herrsching,SBAHN,,2,False,1797652920000,1797653100000,3,True,False,False,1797653056133,1797653131133,2,3,3,,Verspätung eines vorausfahrenden Zuges
+de:09162:1,Karlsplatz,S6,ddb:920S6: :H:j27,150,Ebersberg,SBAHN,,1,False,1797653280000,1797653340000,1,True,False,False,1797653056133,1797653281133,4,1,1,,
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:H:017,571,Arabellapark,UBAHN,,2,False,1797653460000,1797653460000,,False,True,False,1797653056133,1797653281133,4,,,,
+de:09162:1,Karlsplatz,U4,swm:010U4:G:H:017,571,Arabellapark,UBAHN,,2,False,1797653520000,1797653520000,,False,True,False,1797653056133,1797653281133,4,,,,
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:H:017,571,Arabellapark,UBAHN,,2,False,1797654060000,1797654060000,,False,True,False,1797653056133,1797653281133,4,,,,
