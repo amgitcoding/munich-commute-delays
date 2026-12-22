@@ -1,0 +1,3 @@
+station_id,station,line,line_id,trip_code,destination,transport_type,train_type,platform,platform_changed,planned_ts,realtime_ts,delay_min,realtime,cancelled,sev,first_seen_ts,last_seen_ts,n_obs,first_delay_min,max_delay_min,delay_10min_before,infos
+de:09162:10,Pasing,RB6,ddb:90RB6: :R:j27,704,München Hbf,BAHN,,3,False,1797981540000,1797981540000,,False,True,False,1797915164223,1797915839224,2,,,,Fährt nur bis Pasing
+de:09162:10,Pasing,RE70,ddb:90RE7:C:R:j27,371,München Hbf,BAHN,,3,False,1797982380000,1797982380000,,False,True,False,1797915164223,1797915839224,2,,,,
