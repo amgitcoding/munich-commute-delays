@@ -1,2 +1,3 @@
 station_id,station,line,line_id,trip_code,destination,transport_type,train_type,platform,platform_changed,planned_ts,realtime_ts,delay_min,realtime,cancelled,sev,first_seen_ts,last_seen_ts,n_obs,first_delay_min,max_delay_min,delay_10min_before,infos
 de:09162:100,Hauptbahnhof,RB 87,ddb:90M87: :R:j27,292,Augsburg Hbf,BAHN,,17,False,1798160340000,1798160340000,,False,True,False,1798121559090,1798124034094,3,,,,Kurzfristige Erkrankung von Personal
+de:09162:100,Hauptbahnhof,RB 87,ddb:90M87: :R:j27,292,Augsburg Hbf,BAHN,,17,False,1798160340000,1798160340000,,False,True,False,1798125989929,1798128764933,4,,,,Kurzfristige Erkrankung von Personal
