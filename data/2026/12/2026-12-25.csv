@@ -2,3 +2,4 @@ station_id,station,line,line_id,trip_code,destination,transport_type,train_type,
 de:09162:100,Hauptbahnhof,RB 87,ddb:90M87: :R:j27,292,Augsburg Hbf,BAHN,,17,False,1798160340000,1798160340000,,False,True,False,1798121559090,1798124034094,3,,,,Kurzfristige Erkrankung von Personal
 de:09162:100,Hauptbahnhof,RB 87,ddb:90M87: :R:j27,292,Augsburg Hbf,BAHN,,17,False,1798160340000,1798160340000,,False,True,False,1798125989929,1798128764933,4,,,,Kurzfristige Erkrankung von Personal
 de:09162:100,Hauptbahnhof,RB 87,ddb:90M87: :R:j27,292,Augsburg Hbf,BAHN,,17,False,1798160340000,1798160340000,,False,True,False,1798146055999,1798148681002,36,,,,Kurzfristige Erkrankung von Personal
+de:09162:100,Hauptbahnhof,RB 87,ddb:90M87: :R:j27,292,Augsburg Hbf,BAHN,,17,False,1798160340000,1798160340000,,False,True,False,1798148760876,1798152585882,52,,,,Kurzfristige Erkrankung von Personal
