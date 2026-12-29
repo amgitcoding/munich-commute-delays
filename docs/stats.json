@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:37+01:00",
+ "generated": "2026-12-29T17:42+01:00",
  "days": [
   "2026-12-02",
   "2026-12-03",
@@ -30,8 +30,8 @@
   "2026-12-28",
   "2026-12-29"
  ],
- "departures": 76925,
- "journeys": 5837,
+ "departures": 77230,
+ "journeys": 5864,
  "overall": {
   "am": {
    "n": 2973,
@@ -42,11 +42,11 @@
    "start_delay_mean": 2.6
   },
   "pm": {
-   "n": 2864,
+   "n": 2891,
    "transfer_ok": 0.978,
    "late_p50": 1.0,
    "late_p90": 8.0,
-   "on_time": 0.679,
+   "on_time": 0.681,
    "start_delay_mean": 0.1
   }
  },
@@ -6655,78 +6655,78 @@
    "dir": "pm",
    "dow": "Tue",
    "slot": "16:00",
-   "n": 13,
+   "n": 16,
    "transfer_ok": 1.0,
    "late_p50": 2.0,
-   "late_p90": 7.2,
-   "on_time": 0.769,
-   "start_delay_mean": -0.2
+   "late_p90": 6.0,
+   "on_time": 0.812,
+   "start_delay_mean": -0.1
   },
   {
    "dir": "pm",
    "dow": "Tue",
    "slot": "16:10",
-   "n": 12,
-   "transfer_ok": 0.917,
-   "late_p50": 2.0,
-   "late_p90": 13.1,
-   "on_time": 0.583,
-   "start_delay_mean": 0.2
+   "n": 16,
+   "transfer_ok": 0.938,
+   "late_p50": 1.0,
+   "late_p90": 9.5,
+   "on_time": 0.688,
+   "start_delay_mean": 0.1
   },
   {
    "dir": "pm",
    "dow": "Tue",
    "slot": "16:20",
-   "n": 12,
+   "n": 16,
    "transfer_ok": 1.0,
-   "late_p50": 1.5,
-   "late_p90": 23.4,
-   "on_time": 0.667,
-   "start_delay_mean": 0.5
+   "late_p50": 2.0,
+   "late_p90": 17.5,
+   "on_time": 0.562,
+   "start_delay_mean": 0.4
   },
   {
    "dir": "pm",
    "dow": "Tue",
    "slot": "16:30",
-   "n": 12,
-   "transfer_ok": 0.917,
-   "late_p50": 1.0,
-   "late_p90": 22.2,
-   "on_time": 0.667,
-   "start_delay_mean": 0.7
+   "n": 16,
+   "transfer_ok": 0.938,
+   "late_p50": 0.0,
+   "late_p90": 19.0,
+   "on_time": 0.75,
+   "start_delay_mean": 0.5
   },
   {
    "dir": "pm",
    "dow": "Tue",
    "slot": "16:40",
-   "n": 11,
+   "n": 15,
    "transfer_ok": 1.0,
-   "late_p50": 4.0,
+   "late_p50": 2.0,
    "late_p90": 8.0,
-   "on_time": 0.455,
+   "on_time": 0.6,
    "start_delay_mean": 0.0
   },
   {
    "dir": "pm",
    "dow": "Tue",
    "slot": "16:50",
-   "n": 9,
-   "transfer_ok": 0.778,
-   "late_p50": 5.0,
-   "late_p90": 13.6,
-   "on_time": 0.333,
+   "n": 13,
+   "transfer_ok": 0.846,
+   "late_p50": 2.0,
+   "late_p90": 12.0,
+   "on_time": 0.538,
    "start_delay_mean": 0.0
   },
   {
    "dir": "pm",
    "dow": "Tue",
    "slot": "17:00",
-   "n": 6,
-   "transfer_ok": 0.667,
-   "late_p50": 3.5,
-   "late_p90": 13.0,
-   "on_time": 0.5,
-   "start_delay_mean": 0.3
+   "n": 10,
+   "transfer_ok": 0.8,
+   "late_p50": 1.5,
+   "late_p90": 12.2,
+   "on_time": 0.7,
+   "start_delay_mean": 0.2
   },
   {
    "dir": "pm",
@@ -8021,33 +8021,33 @@
    "dir": "pm",
    "line": "RB 86",
    "via": "Hauptbahnhof",
-   "n": 46,
-   "transfer_ok": 0.957,
-   "late_p50": 0.5,
+   "n": 49,
+   "transfer_ok": 0.959,
+   "late_p50": 1.0,
    "late_p90": 16.0,
-   "on_time": 0.696,
+   "on_time": 0.673,
    "start_delay_mean": 0.0
   },
   {
    "dir": "pm",
    "line": "RB 87",
    "via": "Hauptbahnhof",
-   "n": 210,
+   "n": 211,
    "transfer_ok": 0.943,
    "late_p50": 1.0,
-   "late_p90": 14.1,
-   "on_time": 0.7,
+   "late_p90": 14.0,
+   "on_time": 0.701,
    "start_delay_mean": 0.1
   },
   {
    "dir": "pm",
    "line": "RB6",
    "via": "Hauptbahnhof",
-   "n": 345,
+   "n": 349,
    "transfer_ok": 0.954,
-   "late_p50": 2.0,
+   "late_p50": 1.0,
    "late_p90": 7.0,
-   "on_time": 0.704,
+   "on_time": 0.708,
    "start_delay_mean": 0.0
   },
   {
@@ -8076,22 +8076,22 @@
    "dir": "pm",
    "line": "RB66",
    "via": "Hauptbahnhof",
-   "n": 107,
+   "n": 108,
    "transfer_ok": 0.935,
    "late_p50": 1.0,
    "late_p90": 14.0,
-   "on_time": 0.729,
+   "on_time": 0.731,
    "start_delay_mean": 0.3
   },
   {
    "dir": "pm",
    "line": "RB74",
    "via": "Hauptbahnhof",
-   "n": 28,
+   "n": 29,
    "transfer_ok": 1.0,
-   "late_p50": 0.5,
-   "late_p90": 4.9,
-   "on_time": 0.857,
+   "late_p50": 0.0,
+   "late_p90": 4.6,
+   "on_time": 0.862,
    "start_delay_mean": 0.0
   },
   {
@@ -8131,22 +8131,22 @@
    "dir": "pm",
    "line": "RE61",
    "via": "Hauptbahnhof",
-   "n": 77,
-   "transfer_ok": 0.948,
+   "n": 80,
+   "transfer_ok": 0.95,
    "late_p50": 2.0,
    "late_p90": 8.0,
-   "on_time": 0.61,
+   "on_time": 0.625,
    "start_delay_mean": 0.4
   },
   {
    "dir": "pm",
    "line": "RE70",
    "via": "Hauptbahnhof",
-   "n": 127,
+   "n": 128,
    "transfer_ok": 0.992,
    "late_p50": 2.0,
-   "late_p90": 3.4,
-   "on_time": 0.74,
+   "late_p90": 3.3,
+   "on_time": 0.742,
    "start_delay_mean": -0.1
   },
   {
@@ -8186,11 +8186,11 @@
    "dir": "pm",
    "line": "S3",
    "via": "Karlsplatz",
-   "n": 641,
+   "n": 645,
    "transfer_ok": 0.995,
    "late_p50": 3.0,
-   "late_p90": 9.0,
-   "on_time": 0.471,
+   "late_p90": 8.6,
+   "on_time": 0.473,
    "start_delay_mean": 0.1
   },
   {
@@ -8208,33 +8208,33 @@
    "dir": "pm",
    "line": "S5",
    "via": "Karlsplatz",
-   "n": 135,
+   "n": 138,
    "transfer_ok": 0.993,
    "late_p50": 1.0,
-   "late_p90": 6.6,
-   "on_time": 0.652,
+   "late_p90": 6.3,
+   "on_time": 0.659,
    "start_delay_mean": 0.1
   },
   {
    "dir": "pm",
    "line": "S6",
    "via": "Karlsplatz",
-   "n": 514,
+   "n": 517,
    "transfer_ok": 0.996,
    "late_p50": -2.0,
    "late_p90": 6.0,
-   "on_time": 0.825,
+   "on_time": 0.826,
    "start_delay_mean": 0.0
   },
   {
    "dir": "pm",
    "line": "S8",
    "via": "Karlsplatz",
-   "n": 152,
+   "n": 155,
    "transfer_ok": 0.987,
    "late_p50": 0.0,
    "late_p90": 7.0,
-   "on_time": 0.717,
+   "on_time": 0.723,
    "start_delay_mean": 0.3
   }
  ],
@@ -8252,44 +8252,44 @@
    "cancel_rate": 0.014
   },
   "RB 86": {
-   "n": 292,
-   "mean": 2.99,
+   "n": 293,
+   "mean": 2.98,
    "p90": 8.0,
    "cancel_rate": 0.01
   },
   "RB 87": {
-   "n": 532,
-   "mean": 3.08,
+   "n": 534,
+   "mean": 3.07,
    "p90": 7.0,
    "cancel_rate": 0.015
   },
   "RB6": {
-   "n": 901,
+   "n": 905,
    "mean": 6.1,
    "p90": 17.0,
    "cancel_rate": 0.009
   },
   "RB60": {
-   "n": 311,
-   "mean": 6.65,
+   "n": 313,
+   "mean": 6.61,
    "p90": 18.0,
-   "cancel_rate": 0.01
+   "cancel_rate": 0.009
   },
   "RB65": {
-   "n": 514,
-   "mean": 3.73,
+   "n": 515,
+   "mean": 3.74,
    "p90": 7.0,
    "cancel_rate": 0.006
   },
   "RB66": {
-   "n": 675,
-   "mean": 3.77,
+   "n": 677,
+   "mean": 3.76,
    "p90": 8.0,
    "cancel_rate": 0.003
   },
   "RB74": {
-   "n": 415,
-   "mean": 1.69,
+   "n": 417,
+   "mean": 1.68,
    "p90": 5.0,
    "cancel_rate": 0.005
   },
@@ -8303,17 +8303,17 @@
    "n": 254,
    "mean": 4.67,
    "p90": 14.0,
-   "cancel_rate": 0.004
+   "cancel_rate": 0.008
   },
   "RE 89": {
-   "n": 208,
-   "mean": 5.98,
-   "p90": 20.0,
+   "n": 209,
+   "mean": 6.06,
+   "p90": 20.4,
    "cancel_rate": 0.041
   },
   "RE 9": {
-   "n": 370,
-   "mean": 2.79,
+   "n": 371,
+   "mean": 2.78,
    "p90": 8.0,
    "cancel_rate": 0.021
   },
@@ -8324,9 +8324,9 @@
    "cancel_rate": 0.0
   },
   "RE61": {
-   "n": 107,
-   "mean": 4.61,
-   "p90": 11.4,
+   "n": 108,
+   "mean": 4.57,
+   "p90": 11.3,
    "cancel_rate": 0.018
   },
   "RE62": {
@@ -8336,14 +8336,14 @@
    "cancel_rate": 0.0
   },
   "RE70": {
-   "n": 379,
+   "n": 380,
    "mean": 3.74,
    "p90": 9.0,
    "cancel_rate": 0.003
   },
   "RE72": {
-   "n": 395,
-   "mean": 1.3,
+   "n": 396,
+   "mean": 1.31,
    "p90": 3.0,
    "cancel_rate": 0.005
   },
@@ -8369,34 +8369,34 @@
    "n": 102,
    "mean": 0.75,
    "p90": 3.9,
-   "cancel_rate": 0.056
+   "cancel_rate": 0.064
   },
   "S3": {
-   "n": 2722,
+   "n": 2735,
    "mean": 4.35,
    "p90": 10.0,
-   "cancel_rate": 0.037
+   "cancel_rate": 0.038
   },
   "S4": {
-   "n": 2239,
+   "n": 2245,
    "mean": 2.56,
    "p90": 6.0,
    "cancel_rate": 0.005
   },
   "S5": {
-   "n": 1201,
-   "mean": 2.17,
+   "n": 1207,
+   "mean": 2.19,
    "p90": 7.0,
    "cancel_rate": 0.092
   },
   "S6": {
-   "n": 2308,
+   "n": 2315,
    "mean": 4.34,
    "p90": 10.0,
    "cancel_rate": 0.008
   },
   "S8": {
-   "n": 2360,
+   "n": 2366,
    "mean": 3.67,
    "p90": 8.0,
    "cancel_rate": 0.015
@@ -9408,80 +9408,80 @@
      "best": 36.0
     },
     "16:00": {
-     "n": 16,
-     "p50": 40.5,
-     "p90": 43.5,
+     "n": 17,
+     "p50": 40.0,
+     "p90": 43.4,
      "best": 36.0
     },
     "16:05": {
-     "n": 16,
+     "n": 17,
      "p50": 39.0,
      "p90": 42.0,
      "best": 33.0
     },
     "16:10": {
-     "n": 16,
+     "n": 17,
      "p50": 42.0,
-     "p90": 45.5,
+     "p90": 45.4,
      "best": 37.0
     },
     "16:15": {
-     "n": 16,
+     "n": 17,
      "p50": 39.0,
      "p90": 42.0,
      "best": 36.0
     },
     "16:20": {
-     "n": 16,
+     "n": 17,
      "p50": 41.0,
-     "p90": 46.5,
+     "p90": 46.4,
      "best": 35.0
     },
     "16:25": {
-     "n": 16,
-     "p50": 40.5,
+     "n": 17,
+     "p50": 41.0,
      "p90": 42.0,
      "best": 32.0
     },
     "16:30": {
-     "n": 16,
-     "p50": 39.5,
-     "p90": 44.5,
+     "n": 17,
+     "p50": 39.0,
+     "p90": 44.2,
      "best": 32.0
     },
     "16:35": {
-     "n": 16,
+     "n": 17,
      "p50": 38.0,
      "p90": 43.0,
      "best": 34.0
     },
     "16:40": {
-     "n": 14,
-     "p50": 40.5,
-     "p90": 49.9,
+     "n": 15,
+     "p50": 40.0,
+     "p90": 49.2,
      "best": 31.0
     },
     "16:45": {
-     "n": 13,
+     "n": 14,
      "p50": 40.0,
-     "p90": 46.4,
+     "p90": 46.1,
      "best": 26.0
     },
     "16:50": {
-     "n": 12,
-     "p50": 38.5,
+     "n": 13,
+     "p50": 38.0,
      "p90": 43.0,
      "best": 35.0
     },
     "16:55": {
-     "n": 13,
-     "p50": 40.0,
-     "p90": 45.8,
+     "n": 14,
+     "p50": 39.5,
+     "p90": 45.2,
      "best": 33.0
     },
     "17:00": {
-     "n": 13,
-     "p50": 39.0,
+     "n": 14,
+     "p50": 39.5,
      "p90": 42.0,
      "best": 35.0
     },
@@ -10579,276 +10579,6 @@
   },
   {
    "dir": "pm",
-   "line": "RB 87",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 14:33",
-   "start_delay": 0.0,
-   "late": 3.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S3",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 14:43",
-   "start_delay": 0.0,
-   "late": 2.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE70",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 14:43",
-   "start_delay": 0.0,
-   "late": 1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S6",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 14:53",
-   "start_delay": 0.0,
-   "late": -3.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE70",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 14:53",
-   "start_delay": 0.0,
-   "late": 1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S3",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:03",
-   "start_delay": 0.0,
-   "late": 2.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RB60",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:03",
-   "start_delay": 0.0,
-   "late": 1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S8",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:09",
-   "start_delay": 0.0,
-   "late": 2.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RB60",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:09",
-   "start_delay": 0.0,
-   "late": 1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S3",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:13",
-   "start_delay": 0.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE 89",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:13",
-   "start_delay": 0.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S3",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:19",
-   "start_delay": 0.0,
-   "late": -2.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RB74",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:19",
-   "start_delay": 0.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S3",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:24",
-   "start_delay": 0.0,
-   "late": 7.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE96",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:24",
-   "start_delay": 0.0,
-   "late": 1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S8",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:29",
-   "start_delay": 0.0,
-   "late": -1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE 9",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:29",
-   "start_delay": 0.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S6",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:34",
-   "start_delay": 0.0,
-   "late": -4.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE 9",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:34",
-   "start_delay": 0.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S5",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:39",
-   "start_delay": 3.0,
-   "late": 3.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE61",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:39",
-   "start_delay": 3.0,
-   "late": 1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S3",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:44",
-   "start_delay": 0.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE61",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:44",
-   "start_delay": 0.0,
-   "late": 1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S8",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:49",
-   "start_delay": 0.0,
-   "late": -3.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RE61",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:49",
-   "start_delay": 0.0,
-   "late": 1.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "S6",
-   "via": "Karlsplatz",
-   "dep": "Tue 29.12 15:54",
-   "start_delay": 0.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
-   "line": "RB 87",
-   "via": "Hauptbahnhof",
-   "dep": "Tue 29.12 15:54",
-   "start_delay": 0.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "pm",
    "line": "S5",
    "via": "Karlsplatz",
    "dep": "Tue 29.12 15:59",
@@ -10874,6 +10604,276 @@
    "dep": "Tue 29.12 16:04",
    "start_delay": 0.0,
    "late": 2.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB6",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:04",
+   "start_delay": 0.0,
+   "late": 1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S8",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:09",
+   "start_delay": 0.0,
+   "late": -3.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB6",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:09",
+   "start_delay": 0.0,
+   "late": 1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S6",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:14",
+   "start_delay": 0.0,
+   "late": -5.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB6",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:14",
+   "start_delay": 0.0,
+   "late": 1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S5",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:19",
+   "start_delay": 0.0,
+   "late": 0.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB74",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:19",
+   "start_delay": 0.0,
+   "late": 0.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S3",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:24",
+   "start_delay": 0.0,
+   "late": 3.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB 86",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:24",
+   "start_delay": 0.0,
+   "late": 10.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S8",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:29",
+   "start_delay": 0.0,
+   "late": -1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB 86",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:29",
+   "start_delay": 0.0,
+   "late": 10.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S6",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:34",
+   "start_delay": 0.0,
+   "late": 0.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB 86",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:34",
+   "start_delay": 0.0,
+   "late": 0.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S5",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:39",
+   "start_delay": 0.0,
+   "late": -1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB66",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:39",
+   "start_delay": 0.0,
+   "late": 0.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S3",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:44",
+   "start_delay": 0.0,
+   "late": 2.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RE61",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:44",
+   "start_delay": 0.0,
+   "late": 1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S8",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:49",
+   "start_delay": 0.0,
+   "late": -3.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RE61",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:49",
+   "start_delay": 0.0,
+   "late": 1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S6",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:54",
+   "start_delay": 0.0,
+   "late": -2.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RE61",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:54",
+   "start_delay": 0.0,
+   "late": 1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S5",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 16:59",
+   "start_delay": 0.0,
+   "late": -2.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RE70",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 16:59",
+   "start_delay": 0.0,
+   "late": 2.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S3",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 17:04",
+   "start_delay": 0.0,
+   "late": 1.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB 87",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 17:04",
+   "start_delay": 0.0,
+   "late": 0.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "S3",
+   "via": "Karlsplatz",
+   "dep": "Tue 29.12 17:09",
+   "start_delay": 0.0,
+   "late": -2.0,
+   "ok": true,
+   "cancelled": false
+  },
+  {
+   "dir": "pm",
+   "line": "RB6",
+   "via": "Hauptbahnhof",
+   "dep": "Tue 29.12 17:09",
+   "start_delay": 0.0,
+   "late": 1.0,
    "ok": true,
    "cancelled": false
   }
