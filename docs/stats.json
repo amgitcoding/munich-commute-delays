@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T04:42+01:00",
+ "generated": "2027-01-01T05:47+01:00",
  "days": [
   "2026-12-02",
   "2026-12-03",
@@ -33,11 +33,11 @@
   "2026-12-31",
   "2027-01-01"
  ],
- "departures": 82210,
- "journeys": 6228,
+ "departures": 82272,
+ "journeys": 6229,
  "overall": {
   "am": {
-   "n": 3155,
+   "n": 3156,
    "transfer_ok": 0.572,
    "late_p50": 1.0,
    "late_p90": 12.0,
@@ -58,12 +58,12 @@
    "dir": "am",
    "dow": "Fri",
    "slot": "05:00",
-   "n": 5,
+   "n": 6,
    "transfer_ok": 1.0,
    "late_p50": -1.0,
    "late_p90": 0.0,
    "on_time": 1.0,
-   "start_delay_mean": 0.4
+   "start_delay_mean": 0.3
   },
   {
    "dir": "am",
@@ -8024,11 +8024,11 @@
    "dir": "am",
    "line": "S8",
    "via": "Karlsplatz",
-   "n": 433,
-   "transfer_ok": 0.792,
+   "n": 434,
+   "transfer_ok": 0.793,
    "late_p50": 0.0,
    "late_p90": 9.0,
-   "on_time": 0.771,
+   "on_time": 0.772,
    "start_delay_mean": 1.2
   },
   {
@@ -8278,8 +8278,8 @@
    "cancel_rate": 0.014
   },
   "RB6": {
-   "n": 966,
-   "mean": 5.92,
+   "n": 967,
+   "mean": 5.91,
    "p90": 17.0,
    "cancel_rate": 0.008
   },
@@ -8302,9 +8302,9 @@
    "cancel_rate": 0.003
   },
   "RB74": {
-   "n": 450,
+   "n": 451,
    "mean": 1.63,
-   "p90": 4.1,
+   "p90": 4.0,
    "cancel_rate": 0.004
   },
   "RE 72": {
@@ -8314,9 +8314,9 @@
    "cancel_rate": 0.0
   },
   "RE 80": {
-   "n": 268,
-   "mean": 4.65,
-   "p90": 14.3,
+   "n": 269,
+   "mean": 4.64,
+   "p90": 14.2,
    "cancel_rate": 0.007
   },
   "RE 89": {
@@ -8386,31 +8386,31 @@
    "cancel_rate": 0.06
   },
   "S3": {
-   "n": 2915,
+   "n": 2917,
    "mean": 4.29,
    "p90": 9.0,
    "cancel_rate": 0.037
   },
   "S4": {
-   "n": 2400,
+   "n": 2402,
    "mean": 2.52,
    "p90": 6.0,
    "cancel_rate": 0.005
   },
   "S5": {
-   "n": 1297,
+   "n": 1298,
    "mean": 2.11,
    "p90": 7.0,
    "cancel_rate": 0.087
   },
   "S6": {
-   "n": 2469,
-   "mean": 4.26,
+   "n": 2471,
+   "mean": 4.25,
    "p90": 9.0,
    "cancel_rate": 0.008
   },
   "S8": {
-   "n": 2527,
+   "n": 2530,
    "mean": 3.57,
    "p90": 8.0,
    "cancel_rate": 0.014
@@ -10293,16 +10293,6 @@
  "recent": [
   {
    "dir": "am",
-   "line": "RE76",
-   "via": "Hauptbahnhof",
-   "dep": "Thu 31.12 10:33",
-   "start_delay": 2.0,
-   "late": 0.0,
-   "ok": true,
-   "cancelled": false
-  },
-  {
-   "dir": "am",
    "line": "RE70",
    "via": "Hauptbahnhof",
    "dep": "Thu 31.12 10:33",
@@ -10589,6 +10579,16 @@
    "start_delay": 1.0,
    "late": 11.0,
    "ok": false,
+   "cancelled": false
+  },
+  {
+   "dir": "am",
+   "line": "S8",
+   "via": "Karlsplatz",
+   "dep": "Fri 01.01 05:03",
+   "start_delay": 0.0,
+   "late": -1.0,
+   "ok": true,
    "cancelled": false
   },
   {
