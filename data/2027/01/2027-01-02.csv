@@ -281,3 +281,197 @@ de:09162:100,Hauptbahnhof,RE 89,ddb:90M89: :R:j27,243,"Aalen, Hauptbahnhof",BAHN
 de:09162:100,Hauptbahnhof,RE 80,ddb:90M80: :R:j27,463,Würzburg Hbf,BAHN,,16,False,1798871760000,1798871760000,,False,True,False,1798868001530,1798868826531,12,,,,
 de:09162:100,Hauptbahnhof,RB74,ddb:90RB7:A:H:j27,33,Buchloe,BAHN,,31,False,1798871940000,1798871940000,,False,True,False,1798868451531,1798868826531,6,,,,Witterungsbedingte Beeinträchtigungen
 de:09162:100,Hauptbahnhof,RE96,ddb:90RE9:6:R:j27,71,Lindau-Reutin,BAHN,,29,False,1798872300000,1798872300000,,False,True,False,1798868751531,1798868826531,2,,,,
+de:09162:1,Karlsplatz,S5,ddb:920S5:A:H:j27,29,Kreuzstraße,SBAHN,,1,False,1798868760000,1798868880000,2,True,False,False,1798868920577,1798868920577,1,2,2,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S6,ddb:920S6: :H:j27,117,Ebersberg,SBAHN,,1,False,1798868880000,1798869000000,2,True,False,False,1798868920577,1798868995577,2,2,2,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S6,ddb:920S6: :R:j27,620,Pasing,SBAHN,,2,False,1798868940000,1798869060000,2,True,False,False,1798868920577,1798868995577,2,2,2,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S4,ddb:920S4: :R:j27,606,Geltendorf,SBAHN,,8,False,1798869060000,1798869060000,,False,True,False,1798868920577,1798869070577,3,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:H:017,444,Arabellapark,UBAHN,,2,False,1798869060000,1798869060000,,False,False,False,1798868920577,1798869070577,3,,2,,
+de:09162:10,Pasing,S3,ddb:920S3:A:R:j27,468,Maisach,SBAHN,,8,False,1798868820000,1798869120000,5,True,False,False,1798868920577,1798869145577,4,5,5,,Fährt nur bis Lochhausen | Umgestürzter Baum auf der Strecke
+de:09162:670,Arabellapark,U4,swm:010U4:G:R:017,1098,Westendstraße,UBAHN,,1,False,1798869060000,1798869120000,1,True,False,False,1798868920577,1798869145577,4,,1,,
+de:09162:1,Karlsplatz,U4,swm:010U4:G:H:017,444,Arabellapark,UBAHN,,2,False,1798869120000,1798869120000,,False,False,False,1798868920577,1798869145577,4,,2,,
+de:09162:1,Karlsplatz,S2,ddb:920S2:A:H:j27,788,Erding,SBAHN,,1,False,1798869060000,1798869180000,2,True,False,False,1798868920577,1798869220577,5,2,2,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S5,ddb:920S5:A:R:j27,302,Pasing,SBAHN,,2,False,1798869060000,1798869180000,2,True,False,False,1798868920577,1798869220577,5,3,3,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S5,ddb:920S5:A:H:j27,31,Aying,SBAHN,,7,False,1798869180000,1798869180000,,False,False,False,1798868920577,1798869220577,5,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:R:017,1098,Westendstraße,UBAHN,,1,False,1798869180000,1798869180000,,False,False,False,1798868920577,1798869220577,5,,,,
+de:09162:1,Karlsplatz,U5,swm:010U5:G:R:017,1068,Laimer Platz,UBAHN,,1,False,1798869240000,1798869180000,-1,True,False,False,1798868920577,1798869295577,6,,1,,
+de:09162:100,Hauptbahnhof,RE 5,ddb:90M05: :H:j27,43,Salzburg Hauptbahnhof,BAHN,,13,False,1798869300000,1798869300000,,False,False,False,1798868920577,1798869295577,6,,,,
+de:09162:1,Karlsplatz,S2,ddb:920S2:A:R:j27,1143,Petershausen,SBAHN,,2,False,1798868760000,1798869360000,10,True,False,False,1798868920577,1798869370577,7,12,12,,
+de:09162:1,Karlsplatz,S8,ddb:920S8: :H:j27,112,Flughafen München,SBAHN,,1,False,1798869300000,1798869360000,1,True,False,False,1798868920577,1798869370577,7,1,1,,Witterungsbedingte Beeinträchtigungen
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:R:017,1068,Laimer Platz,UBAHN,,1,False,1798869360000,1798869360000,,False,False,False,1798868920577,1798869370577,7,,1,,
+de:09162:10,Pasing,S8,ddb:920S8: :R:j27,705,Herrsching,SBAHN,,8,False,1798869300000,1798869420000,2,True,False,False,1798868920577,1798869445577,8,2,2,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S6,ddb:920S6: :H:j27,124,Ebersberg,SBAHN,,6,False,1798869420000,1798869420000,,False,False,False,1798868920577,1798869445577,8,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S3,ddb:920S3:A:H:j27,29,Holzkirchen,SBAHN,,5,True,1798868940000,1798869540000,10,True,False,False,1798868920577,1798869595578,10,8,10,,Fährt nur bis Deisenhofen | Umgestürzter Baum auf der Strecke
+de:09162:1,Karlsplatz,S3,ddb:920S3:A:R:j27,473,Mammendorf,SBAHN,,2,False,1798869300000,1798869480000,3,True,False,False,1798868920577,1798869445577,8,3,3,,Umgestürzter Baum auf der Strecke
+de:09162:10,Pasing,RB66,ddb:90RB6:6:R:j27,186,München Hbf,BAHN,,3,False,1798869480000,1798869480000,,False,True,False,1798868920577,1798869520578,9,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,RB65,ddb:90RB6:5:R:j27,109,München Hbf,BAHN,,3,False,1798869480000,1798869480000,,False,True,False,1798868920577,1798869520578,9,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S4,ddb:920S4: :R:j27,615,Geltendorf,SBAHN,,2,False,1798869480000,1798869480000,,False,True,False,1798868920577,1798869520578,9,,,,Fährt nur bis Fürstenfeldbruck | Umgestürzter Baum auf der Strecke
+de:09162:1,Karlsplatz,S4,ddb:920S4: :H:j27,49,Trudering,SBAHN,,1,False,1798869540000,1798869540000,,False,True,False,1798868920577,1798869595578,10,,,,Fährt nur bis Fürstenfeldbruck
+de:09162:100,Hauptbahnhof,RB65,ddb:90RB6:5:H:j27,9,Weilheim,BAHN,,28,False,1798869540000,1798869540000,,False,True,False,1798868920577,1798869595578,10,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB66,ddb:90RB6:6:H:j27,48,Kochel,BAHN,,28,False,1798869540000,1798869540000,,False,True,False,1798868920577,1798869595578,10,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB 87,ddb:90M87: :R:j27,326,Donauwörth,BAHN,,17,False,1798869540000,1798869540000,,False,True,False,1798868920577,1798869595578,10,,,,Unwetterauswirkungen
+de:09162:1,Karlsplatz,S1,ddb:920S1: :H:j27,26,Leuchtenbergring,SBAHN,,1,False,1798869420000,1798869600000,3,True,False,False,1798868920577,1798869595578,10,4,4,4,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,81198,ddb:90007: :H:j27,65534,Bregenz Bahnhof,BAHN,BUS,27,False,1798869600000,1798869600000,,False,False,False,1798868920577,1798869595578,10,,,,
+de:09162:1,Karlsplatz,U4,swm:010U4:G:R:017,1098,Westendstraße,UBAHN,,1,False,1798869660000,1798869600000,-1,True,False,False,1798868920577,1798869670578,11,,0,,
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:H:017,444,Arabellapark,UBAHN,,2,False,1798869660000,1798869600000,-1,True,False,False,1798868920577,1798869670578,11,,0,,
+de:09162:1,Karlsplatz,S1,ddb:920S1: :R:j27,998,Flughafen München,SBAHN,,2,False,1798869600000,1798869660000,1,True,False,False,1798868920577,1798869670578,11,2,2,2,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S1,ddb:920S1: :R:j27,799,Freising,SBAHN,,2,False,1798869600000,1798869660000,1,True,False,False,1798868920577,1798869670578,11,2,2,2,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB 56,ddb:90M56: :H:j27,52,Lenggries,BAHN,,32,True,1798869720000,1798869720000,,False,False,False,1798868920577,1798869745578,12,,,,
+de:09162:100,Hauptbahnhof,RB 57,ddb:90M57: :H:j27,85,Tegernsee,BAHN,,33,False,1798869720000,1798869720000,,False,False,False,1798868920577,1798869745578,12,,,,
+de:09162:100,Hauptbahnhof,RE1,ddb:90RE1:E:R:j27,589,Ingolstadt Hbf,BAHN,,21,False,1798869720000,1798869720000,,False,False,False,1798868920577,1798869745578,12,,,,
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:R:017,1098,Westendstraße,UBAHN,,1,False,1798869780000,1798869720000,-1,True,False,False,1798868920577,1798869745578,12,,0,,
+de:09162:10,Pasing,S8,ddb:920S8: :H:j27,118,Flughafen München,SBAHN,,6,False,1798869780000,1798869780000,,False,False,False,1798868920577,1798869820578,13,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:H:017,442,Neuperlach Süd,UBAHN,,2,False,1798869840000,1798869840000,,False,False,False,1798868920577,1798869820578,13,,1,,
+de:09162:10,Pasing,RB66,ddb:90RB6:6:H:j27,48,Kochel,BAHN,,4,False,1798869900000,1798869900000,,False,True,False,1798868920577,1798869895578,14,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,RB65,ddb:90RB6:5:H:j27,9,Weilheim,BAHN,,4,False,1798869900000,1798869900000,,False,True,False,1798868920577,1798869895578,14,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U5,swm:010U5:G:H:017,442,Neuperlach Süd,UBAHN,,2,False,1798869900000,1798869900000,,False,False,False,1798868920577,1798869895578,14,,1,,
+de:09162:1,Karlsplatz,S8,ddb:920S8: :R:j27,714,Weßling,SBAHN,,2,False,1798869720000,1798869960000,4,True,False,False,1798868920577,1798869970578,15,3,4,3,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,RB 87,ddb:90M87: :R:j27,326,Donauwörth,BAHN,,10,False,1798869960000,1798869960000,,False,True,False,1798868920577,1798869970578,15,,,,Unwetterauswirkungen
+de:09162:10,Pasing,S4,ddb:920S4: :H:j27,61,Trudering,SBAHN,,5,False,1798870020000,1798870020000,,False,True,False,1798868920577,1798870045578,16,,,,
+de:09162:100,Hauptbahnhof,RB40,ddb:90RB4:O:H:j27,98,Mühldorf,BAHN,,8,False,1798870020000,1798870020000,,False,False,False,1798868920577,1798870045578,16,,,,
+de:09162:1,Karlsplatz,S2,ddb:920S2:A:R:j27,1876,Altomünster,SBAHN,,2,False,1798869960000,1798870080000,2,True,False,False,1798868920577,1798870120578,17,3,3,3,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S3,ddb:920S3:A:R:j27,473,Mammendorf,SBAHN,,8,False,1798870020000,1798870140000,2,True,False,False,1798868920577,1798870195579,18,4,4,3,Umgestürzter Baum auf der Strecke
+de:09162:10,Pasing,S3,ddb:920S3:A:H:j27,35,Deisenhofen,SBAHN,,6,False,1798870140000,1798870140000,,False,False,False,1798868920577,1798870195579,18,,1,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S5,ddb:920S5:A:H:j27,31,Aying,SBAHN,,1,False,1798869960000,1798870200000,4,True,False,False,1798868920577,1798870195579,18,1,4,4,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S6,ddb:920S6: :H:j27,124,Ebersberg,SBAHN,,1,False,1798870080000,1798870260000,3,True,False,False,1798868920577,1798870270579,19,2,3,2,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S6,ddb:920S6: :R:j27,628,Tutzing,SBAHN,,2,False,1798870140000,1798870260000,2,True,False,False,1798868920577,1798870270579,19,2,4,3,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S4,ddb:920S4: :R:j27,615,Geltendorf,SBAHN,,8,False,1798870260000,1798870260000,,False,True,False,1798868920577,1798870270579,19,,,,Fährt nur bis Fürstenfeldbruck | Umgestürzter Baum auf der Strecke
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:H:017,446,Arabellapark,UBAHN,,2,False,1798870260000,1798870260000,,False,False,False,1798868920577,1798870270579,19,,0,,
+de:09162:670,Arabellapark,U4,swm:010U4:G:R:017,1101,Westendstraße,UBAHN,,1,False,1798870260000,1798870260000,,False,False,False,1798868920577,1798870270579,19,,,,
+de:09162:10,Pasing,RB74,ddb:90RB7:A:R:j27,159,München Hbf,BAHN,,3,False,1798870320000,1798870320000,,False,True,False,1798868920577,1798870345579,20,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U4,swm:010U4:G:H:017,446,Arabellapark,UBAHN,,2,False,1798870320000,1798870320000,,False,False,False,1798868920577,1798870345579,20,,,,
+de:09162:1,Karlsplatz,S3,ddb:920S3:A:H:j27,29,Holzkirchen,SBAHN,,1,False,1798869660000,1798870380000,12,True,False,False,1798868920577,1798870420579,21,8,12,10,Fährt nur bis Deisenhofen | Umgestürzter Baum auf der Strecke
+de:09162:10,Pasing,S5,ddb:920S5:A:H:j27,35,Höhenkirchen-Siegertsbrunn,SBAHN,,7,False,1798870380000,1798870380000,,False,False,False,1798868920577,1798870420579,21,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RE62,ddb:90RE6:I:R:j27,8,Lermoos Bahnhof,BAHN,,31,False,1798870380000,1798870380000,,False,True,False,1798868920577,1798870345579,20,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RE61,ddb:90RE6:1:H:j27,6,Mittenwald,BAHN,,30,False,1798870380000,1798870380000,,False,True,False,1798868920577,1798870420579,21,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:R:017,1101,Westendstraße,UBAHN,,1,False,1798870380000,1798870380000,,False,False,False,1798868920577,1798870420579,21,,,,
+de:09162:1,Karlsplatz,U5,swm:010U5:G:R:017,1072,Laimer Platz,UBAHN,,1,False,1798870440000,1798870440000,,False,False,False,1798868920577,1798870495579,22,,0,-1,
+de:09162:1,Karlsplatz,S5,ddb:920S5:A:R:j27,306,Pasing,SBAHN,,2,False,1798870260000,1798870500000,4,True,False,False,1798868920577,1798870495579,22,4,4,4,Witterungsbedingte Beeinträchtigungen
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:R:017,1072,Laimer Platz,UBAHN,,1,False,1798870560000,1798870500000,-1,True,False,False,1798868920577,1798870495579,22,,1,-1,
+de:09162:1,Karlsplatz,S2,ddb:920S2:A:H:j27,65,Erding,SBAHN,,1,False,1798870260000,1798870560000,5,True,False,False,1798868920577,1798870570579,23,3,5,4,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S6,ddb:920S6: :H:j27,130,Grafing-Bahnhof,SBAHN,,6,False,1798870620000,1798870620000,,False,False,False,1798869295577,1798870645579,19,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S8,ddb:920S8: :H:j27,118,Flughafen München,SBAHN,,1,False,1798870500000,1798870680000,3,True,False,False,1798868920577,1798870720579,25,,3,2,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S8,ddb:920S8: :R:j27,714,Weßling,SBAHN,,8,False,1798870500000,1798870680000,3,True,False,False,1798868995577,1798870720579,24,2,3,3,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S4,ddb:920S4: :R:j27,625,Buchenau,SBAHN,,2,False,1798870680000,1798870680000,,False,True,False,1798868920577,1798870720579,25,,,,Fährt nur bis Fürstenfeldbruck | Umgestürzter Baum auf der Strecke
+de:09162:1,Karlsplatz,S4,ddb:920S4: :H:j27,61,Trudering,SBAHN,,1,False,1798870740000,1798870740000,,False,True,False,1798868920577,1798870795579,26,,,,
+de:09162:10,Pasing,RE61,ddb:90RE6:1:H:j27,6,Mittenwald,BAHN,,4,False,1798870740000,1798870740000,,False,True,False,1798869370577,1798870795579,20,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,RE62,ddb:90RE6:I:R:j27,8,Lermoos Bahnhof,BAHN,,4,False,1798870740000,1798870740000,,False,True,False,1798869370577,1798870795579,19,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,RB6,ddb:90RB6: :R:j27,520,München Hbf,BAHN,,3,False,1798870740000,1798870740000,,False,True,False,1798869370577,1798870795579,20,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S3,ddb:920S3:A:R:j27,480,Mammendorf,SBAHN,,2,False,1798870500000,1798870800000,5,True,False,False,1798868920577,1798870795579,26,3,5,4,Umgestürzter Baum auf der Strecke
+de:09162:100,Hauptbahnhof,RE70,ddb:90RE7:C:H:j27,25,Lindau-Reutin,BAHN,,29,False,1798870800000,1798870800000,,False,True,False,1798868920577,1798870870579,27,,,,
+de:09162:100,Hauptbahnhof,RE76,ddb:90RE7:6:H:j27,17,Oberstdorf,BAHN,,29,False,1798870800000,1798870800000,,False,True,False,1798868920577,1798870870579,27,,,,
+de:09162:1,Karlsplatz,S3,ddb:920S3:A:H:j27,35,Deisenhofen,SBAHN,,1,False,1798870860000,1798870860000,,False,False,False,1798868920577,1798870870579,27,,1,1,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U4,swm:010U4:G:R:017,1101,Westendstraße,UBAHN,,1,False,1798870860000,1798870860000,,False,False,False,1798868920577,1798870870579,27,,0,,
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:H:017,446,Arabellapark,UBAHN,,2,False,1798870860000,1798870860000,,False,False,False,1798868920577,1798870870579,27,,0,-1,
+de:09162:1,Karlsplatz,S1,ddb:920S1: :R:j27,1006,Flughafen München,SBAHN,,2,False,1798870800000,1798870920000,2,True,False,False,1798868920577,1798870945580,28,2,2,2,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S1,ddb:920S1: :R:j27,804,Freising,SBAHN,,2,False,1798870800000,1798870920000,2,True,False,False,1798868920577,1798870945580,28,2,2,2,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S6,ddb:920S6: :R:j27,628,Tutzing,SBAHN,,7,False,1798870860000,1798870980000,2,True,False,False,1798869520578,1798870945580,20,3,3,3,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S8,ddb:920S8: :R:j27,724,Herrsching,SBAHN,,2,False,1798870920000,1798871040000,2,True,False,False,1798868995577,1798871095580,29,3,4,3,Witterungsbedingte Beeinträchtigungen
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:R:017,1101,Westendstraße,UBAHN,,1,False,1798870980000,1798870980000,,False,False,False,1798868920577,1798871020580,29,,0,,
+de:09162:10,Pasing,S8,ddb:920S8: :H:j27,122,Flughafen München,SBAHN,,6,False,1798870980000,1798870980000,,False,False,False,1798869595578,1798871020580,20,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U5,swm:010U5:G:R:017,1074,Laimer Platz,UBAHN,,1,False,1798871040000,1798871040000,,False,False,False,1798868920577,1798871095580,30,,3,2,
+de:09162:100,Hauptbahnhof,RE3,ddb:90RE3:C:R:j27,159,Passau Hbf,BAHN,,25,False,1798871040000,1798870980000,-1,True,False,False,1798868920577,1798871095580,30,,0,,
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:H:017,446,Neuperlach Süd,UBAHN,,2,False,1798871040000,1798871100000,1,True,False,False,1798868920577,1798871095580,30,,1,,
+de:09162:1,Karlsplatz,S1,ddb:920S1: :H:j27,33,Leuchtenbergring,SBAHN,,1,False,1798870620000,1798871160000,9,True,False,False,1798868920577,1798871170580,31,9,10,10,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U5,swm:010U5:G:H:017,446,Neuperlach Süd,UBAHN,,2,False,1798871100000,1798871160000,1,True,False,False,1798868920577,1798871095580,30,,1,,
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:R:017,1074,Laimer Platz,UBAHN,,1,False,1798871160000,1798871160000,,False,False,False,1798868920577,1798871170580,31,,3,2,
+de:09162:10,Pasing,RE70,ddb:90RE7:C:H:j27,25,Lindau-Reutin,BAHN,,4,False,1798871160000,1798871160000,,False,True,False,1798869670578,1798871170580,21,,,,
+de:09162:10,Pasing,RE76,ddb:90RE7:6:H:j27,17,Oberstdorf,BAHN,,4,False,1798871160000,1798871160000,,False,True,False,1798869670578,1798871170580,21,,,,
+de:09162:10,Pasing,S4,ddb:920S4: :H:j27,67,Trudering,SBAHN,,5,False,1798871220000,1798871220000,,False,True,False,1798869970578,1798871245580,18,,,,Fährt nur bis Fürstenfeldbruck
+de:09162:1,Karlsplatz,S5,ddb:920S5:A:H:j27,35,Höhenkirchen-Siegertsbrunn,SBAHN,,1,False,1798871160000,1798871340000,3,True,False,False,1798869070577,1798871395580,32,,3,2,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,421,ddb:9491N: :R:j27,270,Kufstein Bahnhof,BAHN,NJ,14,False,1798871280000,1798871280000,,False,False,False,1798868920577,1798871245580,32,,,,
+de:09162:100,Hauptbahnhof,40491,ddb:9491N: :R:j27,446,Kufstein Bahnhof,BAHN,NJ,14,False,1798871280000,1798871280000,,False,False,False,1798868920577,1798871245580,32,,,,
+de:09162:100,Hauptbahnhof,RB16,ddb:90RB1:6:R:j27,446,Nürnberg Hbf,BAHN,,19,False,1798871280000,1798871280000,,False,False,False,1798868920577,1798871320580,33,,,,
+de:09162:100,Hauptbahnhof,RB 56,ddb:90M56: :H:j27,56,Lenggries,BAHN,,33,False,1798871340000,1798871340000,,False,False,False,1798868920577,1798871320580,33,,,,
+de:09162:100,Hauptbahnhof,RB 57,ddb:90M57: :H:j27,91,Tegernsee,BAHN,,33,False,1798871340000,1798871340000,,False,False,False,1798868920577,1798871320580,33,,,,
+de:09162:100,Hauptbahnhof,RB 55,ddb:90M55: :H:j27,55,Bayrischzell,BAHN,,33,False,1798871340000,1798871340000,,False,False,False,1798868920577,1798871320580,33,,,,
+de:09162:1,Karlsplatz,S6,ddb:920S6: :H:j27,130,Grafing-Bahnhof,SBAHN,,1,False,1798871280000,1798871460000,3,True,False,False,1798869070577,1798871470580,33,,3,2,Witterungsbedingte Beeinträchtigungen
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:H:017,449,Arabellapark,UBAHN,,2,False,1798871460000,1798871460000,,False,False,False,1798868920577,1798871470580,35,,,,
+de:09162:670,Arabellapark,U4,swm:010U4:G:R:017,842,Theresienwiese,UBAHN,,1,False,1798871460000,1798871460000,,False,False,False,1798868920577,1798871470580,35,,,,
+de:09162:10,Pasing,S4,ddb:920S4: :R:j27,625,Buchenau,SBAHN,,8,False,1798871460000,1798871460000,,False,True,False,1798870120578,1798871470580,19,,,,Fährt nur bis Fürstenfeldbruck | Umgestürzter Baum auf der Strecke
+de:09162:1,Karlsplatz,U4,swm:010U4:G:H:017,449,Arabellapark,UBAHN,,2,False,1798871520000,1798871460000,-1,True,False,False,1798868920577,1798871545580,36,,0,,
+de:09162:100,Hauptbahnhof,RB6,ddb:90RB6: :H:j27,18,Mittenwald,BAHN,,27,False,1798871520000,1798871520000,,False,True,False,1798868920577,1798871545580,36,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S3,ddb:920S3:A:R:j27,480,Mammendorf,SBAHN,,8,False,1798871220000,1798871580000,6,True,False,False,1798869895578,1798871620580,24,5,6,6,Umgestürzter Baum auf der Strecke
+de:09162:1,Karlsplatz,S6,ddb:920S6: :R:j27,634,Tutzing,SBAHN,,2,False,1798871340000,1798871640000,5,True,False,False,1798869295577,1798871695581,33,2,5,5,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S3,ddb:920S3:A:H:j27,40,Holzkirchen,SBAHN,,6,False,1798871340000,1798871580000,4,True,False,False,1798869970578,1798871470580,21,,4,,Fährt nur bis Deisenhofen | Umgestürzter Baum auf der Strecke
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:R:017,842,Theresienwiese,UBAHN,,1,False,1798871580000,1798871580000,,False,False,False,1798868920577,1798871620580,37,,,,
+de:09162:10,Pasing,S5,ddb:920S5:A:H:j27,39,Kreuzstraße,SBAHN,,7,False,1798871580000,1798871580000,,False,False,False,1798870270579,1798871620580,19,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U5,swm:010U5:G:R:017,1076,Laimer Platz,UBAHN,,1,False,1798871640000,1798871640000,,False,False,False,1798868920577,1798871695581,38,,0,,
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:H:017,640,Neuperlach Süd,UBAHN,,2,False,1798871640000,1798871640000,,False,False,False,1798868920577,1798871695581,38,,2,,
+de:09162:10,Pasing,RE72,ddb:90RE7:2:H:j27,69,München Hbf,BAHN,,3,False,1798871640000,1798871640000,,False,True,False,1798870270579,1798871695581,20,,,,Unwetterauswirkungen
+de:09162:1,Karlsplatz,U5,swm:010U5:G:H:017,640,Neuperlach Süd,UBAHN,,2,False,1798871700000,1798871640000,-1,True,False,False,1798868920577,1798871695581,38,,2,,
+de:09162:1,Karlsplatz,S8,ddb:920S8: :H:j27,122,Flughafen München,SBAHN,,1,False,1798871700000,1798871700000,,False,False,False,1798869520578,1798871695581,30,,1,,Witterungsbedingte Beeinträchtigungen
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:R:017,1076,Laimer Platz,UBAHN,,1,False,1798871760000,1798871700000,-1,True,False,False,1798868920577,1798871770581,39,,0,-1,
+de:09162:1,Karlsplatz,S2,ddb:920S2:A:H:j27,71,Markt Schwaben,SBAHN,,1,False,1798871460000,1798871760000,5,True,False,False,1798869295577,1798871770581,34,3,5,4,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S5,ddb:920S5:A:R:j27,313,Pasing,SBAHN,,2,False,1798871460000,1798871760000,5,True,False,False,1798869445577,1798871770581,32,3,5,4,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S8,ddb:920S8: :R:j27,724,Herrsching,SBAHN,,8,False,1798871700000,1798871760000,1,True,False,False,1798870495579,1798871770581,18,3,3,2,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RE 89,ddb:90M89: :R:j27,243,"Aalen, Hauptbahnhof",BAHN,,16,False,1798871760000,1798871760000,,False,True,False,1798868920577,1798871770581,39,,,,
+de:09162:100,Hauptbahnhof,RE 80,ddb:90M80: :R:j27,463,Würzburg Hbf,BAHN,,16,False,1798871760000,1798871760000,,False,True,False,1798868920577,1798871770581,39,,,,
+de:09162:10,Pasing,S6,ddb:920S6: :H:j27,137,Ebersberg,SBAHN,,6,False,1798871820000,1798871820000,,False,False,False,1798870495579,1798871845581,19,1,1,1,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S4,ddb:920S4: :R:j27,634,Geltendorf,SBAHN,,2,False,1798871880000,1798871880000,,False,True,False,1798869670578,1798871920581,31,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,RB6,ddb:90RB6: :H:j27,18,Mittenwald,BAHN,,4,False,1798871880000,1798871880000,,False,True,False,1798870570579,1798871920581,19,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB74,ddb:90RB7:A:H:j27,33,Buchloe,BAHN,,31,False,1798871940000,1798871940000,,False,True,False,1798868920577,1798871995581,42,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB 54,ddb:90M54: :H:j27,22,Kufstein Bahnhof,BAHN,,7,False,1798871940000,1798871940000,,False,False,False,1798868920577,1798871995581,42,,,,
+de:09162:1,Karlsplatz,S4,ddb:920S4: :H:j27,67,Trudering,SBAHN,,1,False,1798871940000,1798871940000,,False,True,False,1798869670578,1798871995581,32,,,,Fährt nur bis Fürstenfeldbruck
+de:09162:1,Karlsplatz,S3,ddb:920S3:A:R:j27,482,Maisach,SBAHN,,2,False,1798871700000,1798872000000,5,True,False,False,1798869445577,1798871995581,35,3,5,3,Fährt nur bis Lochhausen | Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U4,swm:010U4:G:R:017,842,Theresienwiese,UBAHN,,1,False,1798872060000,1798872000000,-1,True,False,False,1798868920577,1798872145581,44,,3,,
+de:09162:670,Arabellapark,U4,swm:010U4:G:R:017,844,Theresienwiese,UBAHN,,1,False,1798872060000,1798872060000,,False,False,False,1798868920577,1798872070581,43,,,,
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:H:017,449,Arabellapark,UBAHN,,2,False,1798872060000,1798872060000,,False,False,False,1798868920577,1798872070581,43,,3,-1,
+de:09162:1,Karlsplatz,S1,ddb:920S1: :R:j27,1014,Flughafen München,SBAHN,,2,False,1798872000000,1798872120000,2,True,False,False,1798869745578,1798872145581,33,,2,2,Witterungsbedingte Beeinträchtigungen
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:H:017,451,Arabellapark,UBAHN,,2,False,1798872060000,1798872120000,1,True,False,False,1798868920577,1798872070581,43,,1,,
+de:09162:1,Karlsplatz,U4,swm:010U4:G:H:017,451,Arabellapark,UBAHN,,2,False,1798872120000,1798872120000,,False,False,False,1798868920577,1798872145581,44,,,,
+de:09162:100,Hauptbahnhof,RE2,ddb:90RE2:B:H:j27,7,Hof Hbf,BAHN,,24,False,1798872120000,1798872120000,,False,False,False,1798868920577,1798872145581,44,,,,
+de:09162:1,Karlsplatz,S2,ddb:920S2:A:R:j27,1155,Petershausen,SBAHN,,2,False,1798871160000,1798872240000,18,True,False,False,1798868920577,1798872295581,46,9,20,19,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S3,ddb:920S3:A:H:j27,40,Holzkirchen,SBAHN,,1,False,1798872060000,1798872240000,3,True,False,False,1798869745578,1798872295581,35,,4,2,Fährt nur bis Deisenhofen | Umgestürzter Baum auf der Strecke
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:R:017,842,Theresienwiese,UBAHN,,1,False,1798872180000,1798872180000,,False,False,False,1798868920577,1798872220581,45,,3,,
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:R:017,844,Theresienwiese,UBAHN,,1,False,1798872180000,1798872180000,,False,False,False,1798868920577,1798872220581,45,,,,
+de:09162:10,Pasing,S8,ddb:920S8: :H:j27,126,Flughafen München,SBAHN,,6,False,1798872180000,1798872180000,,False,False,False,1798870870579,1798872220581,19,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U5,swm:010U5:G:R:017,1078,Laimer Platz,UBAHN,,1,False,1798872240000,1798872180000,-1,True,False,False,1798868920577,1798872295581,46,,1,-1,
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:H:017,450,Neuperlach Süd,UBAHN,,2,False,1798872240000,1798872240000,,False,False,False,1798868920577,1798872295581,46,,,,
+de:09162:10,Pasing,RE 89,ddb:90M89: :R:j27,243,"Aalen, Hauptbahnhof",BAHN,,10,False,1798872240000,1798872240000,,False,True,False,1798871020580,1798872295581,18,,,,
+de:09162:10,Pasing,RE 80,ddb:90M80: :R:j27,463,Würzburg Hbf,BAHN,,10,False,1798872240000,1798872240000,,False,True,False,1798871020580,1798872295581,18,,,,
+de:09162:10,Pasing,S6,ddb:920S6: :R:j27,634,Tutzing,SBAHN,,7,False,1798872060000,1798872300000,4,True,False,False,1798870720579,1798872295581,22,6,6,5,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U5,swm:010U5:G:H:017,450,Neuperlach Süd,UBAHN,,2,False,1798872300000,1798872300000,,False,False,False,1798868920577,1798872295581,46,,,,
+de:09162:100,Hauptbahnhof,RE96,ddb:90RE9:6:R:j27,71,Lindau-Reutin,BAHN,,29,False,1798872300000,1798872300000,,False,True,False,1798868920577,1798872295581,46,,,,
+de:09162:6,Hauptbahnhof,U5,swm:010U5:G:R:017,1078,Laimer Platz,UBAHN,,1,False,1798872360000,1798872300000,-1,True,False,False,1798869145577,1798872370581,44,,1,-1,
+de:09162:1,Karlsplatz,S1,ddb:920S1: :H:j27,40,Leuchtenbergring,SBAHN,,1,False,1798871820000,1798872360000,9,True,False,False,1798869595578,1798872370581,30,5,9,9,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S1,ddb:920S1: :H:j27,307,Leuchtenbergring,SBAHN,,1,False,1798871820000,1798872360000,9,True,False,False,1798869670578,1798872370581,30,6,9,9,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S8,ddb:920S8: :R:j27,730,Herrsching,SBAHN,,2,False,1798872120000,1798872420000,5,True,False,False,1798870195579,1798872445582,31,3,5,3,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,RB74,ddb:90RB7:A:H:j27,33,Buchloe,BAHN,,4,False,1798872420000,1798872420000,,False,True,False,1798871095580,1798872445582,19,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S4,ddb:920S4: :H:j27,79,Trudering,SBAHN,,5,False,1798872420000,1798872420000,,False,True,False,1798871245580,1798872445582,17,,,,Fährt nur bis Fürstenfeldbruck
+de:09162:1,Karlsplatz,S5,ddb:920S5:A:H:j27,39,Kreuzstraße,SBAHN,,1,False,1798872360000,1798872540000,3,True,False,False,1798870270579,1798872595582,32,,3,1,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S3,ddb:920S3:A:H:j27,43,Holzkirchen,SBAHN,,6,False,1798872540000,1798872600000,1,True,False,False,1798871245580,1798872595582,19,1,1,1,Fährt nur bis Deisenhofen | Umgestürzter Baum auf der Strecke
+de:09162:1,Karlsplatz,U4,swm:010U4:G:R:017,844,Theresienwiese,UBAHN,,1,False,1798872660000,1798872600000,-1,True,False,False,1798868920577,1798872670582,51,,0,,
+de:09162:680,Richard-Strauss-Straße,U4,swm:010U4:G:H:017,451,Arabellapark,UBAHN,,2,False,1798872660000,1798872600000,-1,True,False,False,1798868920577,1798872670582,51,,0,,
+de:09162:10,Pasing,S3,ddb:920S3:A:R:j27,482,Maisach,SBAHN,,8,False,1798872420000,1798872720000,5,True,False,False,1798871245580,1798872745582,21,4,6,5,Fährt nur bis Lochhausen | Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S6,ddb:920S6: :H:j27,137,Ebersberg,SBAHN,,1,False,1798872480000,1798872660000,3,True,False,False,1798870345579,1798872670582,32,2,3,1,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S6,ddb:920S6: :R:j27,642,Starnberg,SBAHN,,2,False,1798872540000,1798872780000,4,True,False,False,1798870345579,1798872745582,33,2,4,4,Witterungsbedingte Beeinträchtigungen
+de:09162:670,Arabellapark,U4,swm:010U4:G:R:017,846,Theresienwiese,UBAHN,,1,False,1798872660000,1798872720000,1,True,False,False,1798868920577,1798872745582,52,,1,,
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:H:017,230,Arabellapark,UBAHN,,2,False,1798872660000,1798872660000,,False,False,False,1798869445577,1798872670582,44,,,,
+de:09162:10,Pasing,RB66,ddb:90RB6:6:R:j27,190,München Hbf,BAHN,,3,False,1798872660000,1798872660000,,False,True,False,1798871470580,1798872670582,17,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,S4,ddb:920S4: :R:j27,634,Geltendorf,SBAHN,,8,False,1798872660000,1798872660000,,False,True,False,1798871545580,1798872670582,16,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,U4,swm:010U4:G:H:017,230,Arabellapark,UBAHN,,2,False,1798872720000,1798872720000,,False,False,False,1798868920577,1798872745582,52,,,,
+de:09162:10,Pasing,RE96,ddb:90RE9:6:R:j27,71,Lindau-Reutin,BAHN,,4,False,1798872720000,1798872720000,,False,True,False,1798871545580,1798872745582,17,,,,
+de:09162:6,Hauptbahnhof,U4,swm:010U4:G:R:017,844,Theresienwiese,UBAHN,,1,False,1798872780000,1798872720000,-1,True,False,False,1798869820578,1798872745582,40,,0,,
+de:09162:10,Pasing,S5,ddb:920S5:A:H:j27,44,Aying,SBAHN,,7,False,1798872780000,1798872780000,,False,False,False,1798871620580,1798872745582,16,,,,
+de:09162:1,Karlsplatz,S4,ddb:920S4: :R:j27,644,Geltendorf,SBAHN,,2,False,1798873080000,1798873080000,,False,True,False,1798870870579,1798872745582,26,,,,
+de:09162:100,Hauptbahnhof,RB 87,ddb:90M87: :R:j27,346,Donauwörth,BAHN,,20,False,1798873140000,1798873140000,,False,True,False,1798869670578,1798872745582,42,,,,
+de:09162:100,Hauptbahnhof,RB6,ddb:90RB6: :H:j27,286,Weilheim,BAHN,,28,False,1798873140000,1798873140000,,False,True,False,1798869670578,1798872745582,42,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB66,ddb:90RB6:6:H:j27,24,Kochel,BAHN,,28,False,1798873140000,1798873140000,,False,True,False,1798869670578,1798872745582,42,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB 86,ddb:90M86: :R:j27,125,Dinkelscherben,BAHN,,20,False,1798873140000,1798873140000,,False,True,False,1798869670578,1798872745582,42,,,,Unwetterauswirkungen
+de:09162:1,Karlsplatz,S4,ddb:920S4: :H:j27,79,Trudering,SBAHN,,1,False,1798873140000,1798873140000,,False,True,False,1798870945580,1798872745582,25,,,,Fährt nur bis Fürstenfeldbruck
+de:09162:10,Pasing,RB66,ddb:90RB6:6:H:j27,24,Kochel,BAHN,,4,False,1798873500000,1798873500000,,False,True,False,1798872370581,1798872745582,6,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:10,Pasing,RB6,ddb:90RB6: :H:j27,286,Weilheim,BAHN,,4,False,1798873500000,1798873500000,,False,True,False,1798872370581,1798872745582,6,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB 68,ddb:90M68: :H:j27,3,Füssen,BAHN,,31,False,1798873560000,1798873560000,,False,True,False,1798870420579,1798872745582,32,,,,
+de:09162:10,Pasing,RB 87,ddb:90M87: :R:j27,346,Donauwörth,BAHN,,10,False,1798873560000,1798873560000,,False,True,False,1798872520582,1798872745582,4,,,,
+de:09162:10,Pasing,RB 86,ddb:90M86: :R:j27,125,Dinkelscherben,BAHN,,10,False,1798873560000,1798873560000,,False,True,False,1798872520582,1798872745582,4,,,,Unwetterauswirkungen
+de:09162:10,Pasing,S4,ddb:920S4: :H:j27,87,Trudering,SBAHN,,5,False,1798873620000,1798873620000,,False,True,False,1798872670582,1798872745582,2,,,,Fährt nur bis Fürstenfeldbruck
+de:09162:10,Pasing,S4,ddb:920S4: :R:j27,644,Geltendorf,SBAHN,,8,False,1798873860000,1798873860000,,False,True,False,1798872745582,1798872745582,1,,,,
+de:09162:100,Hauptbahnhof,RE61,ddb:90RE6:1:H:j27,10,Mittenwald,BAHN,,26,False,1798873980000,1798873980000,,False,True,False,1798870570579,1798872745582,30,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:1,Karlsplatz,S4,ddb:920S4: :R:j27,653,Buchenau,SBAHN,,2,False,1798874280000,1798874280000,,False,True,False,1798872220581,1798872745582,8,,,,
+de:09162:1,Karlsplatz,S4,ddb:920S4: :H:j27,87,Trudering,SBAHN,,1,False,1798874340000,1798874340000,,False,True,False,1798872370581,1798872745582,6,,,,Fährt nur bis Fürstenfeldbruck
+de:09162:100,Hauptbahnhof,RE72,ddb:90RE7:2:R:j27,94,"Memmingen, Bahnhof ZOB",BAHN,,30,False,1798874400000,1798874400000,,False,True,False,1798870945580,1798872745582,25,,,,Unwetterauswirkungen
+de:09162:100,Hauptbahnhof,RB 55,ddb:90M55: :H:j27,61,Bayrischzell,BAHN,,34,False,1798874940000,1798874940000,,False,True,False,1798871320580,1798872745582,20,,,,
+de:09162:100,Hauptbahnhof,RB60,ddb:90RB6:0:R:j27,143,Ehrwald Zugspitzbahn Bahnhof,BAHN,,27,False,1798875120000,1798875120000,,False,True,False,1798871395580,1798872745582,19,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RB6,ddb:90RB6: :H:j27,29,Mittenwald,BAHN,,28,False,1798875120000,1798875120000,,False,True,False,1798871395580,1798872745582,19,,,,Witterungsbedingte Beeinträchtigungen
+de:09162:100,Hauptbahnhof,RE 9,ddb:90M09: :R:j27,348,Ulm Hauptbahnhof,BAHN,,16,False,1798875240000,1798875240000,,False,True,False,1798871620580,1798872745582,16,,,,
+de:09162:100,Hauptbahnhof,RB74,ddb:90RB7:A:H:j27,38,Buchloe,BAHN,,31,False,1798875540000,1798875540000,,False,True,False,1798871845581,1798872745582,13,,,,Witterungsbedingte Beeinträchtigungen
